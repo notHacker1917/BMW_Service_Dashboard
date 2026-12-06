@@ -7,7 +7,7 @@
 - 4GB+ RAM
 - OpenAI API key 
 
-### Setup
+### Setup 
 ```bash 
 pip install -r requirements.txt
 export OPENAI_API_KEY=your-key
