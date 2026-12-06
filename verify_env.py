@@ -5,7 +5,7 @@ from pathlib import Path
 
 def check_python_version():
     """Check Python version."""
-    version = sys.version_info
+    version = sys.version_info 
     print(f"✓ Python {version.major}.{version.minor}.{version.micro}")
     if version.major < 3 or (version.major == 3 and version.minor < 11):
         print("  WARNING: Python 3.11+ recommended")
