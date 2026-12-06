@@ -3,7 +3,7 @@
 ## 5-Minute Setup
 
 ### Step 1: Install Dependencies
-```bash
+```bash 
 pip install -r requirements.txt 
 ```
 
